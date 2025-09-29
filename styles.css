@@ -1,0 +1,333 @@
+/* Reset and base styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #111b21;
+    color: #e9edef;
+}
+
+.wa-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* --- Sidebar adjustments --- */
+.wa-sidebar {
+    width: 72px;
+    background: #202c33;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    border-right: 1px solid #222;
+    min-width: 72px;
+    list-style: none;
+}
+
+.wa-sidebar-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 0;
+    width: 100%;
+}
+
+.wa-sidebar-icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+.wa-sidebar-nav-upper li {
+    list-style: none;
+    position: relative;
+    right: 20px;
+}
+
+.wa-sidebar-icons i:first-child {
+    margin-bottom: 12px;
+}
+
+.wa-sidebar-icons-separator {
+    width: 32px;
+    height: 1px;
+    background: #2a3942;
+    margin: 0 auto 8px auto;
+    border-radius: 1px;
+    display: block;
+}
+
+.wa-sidebar-icons i:not(:first-child) {
+    margin: 8px 0;
+}
+
+/* --- Sidebar bottom nav --- */
+.wa-sidebar-bottom-nav {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    padding-bottom: 16px;
+    position: relative;
+    
+}
+.wa-meta {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: none;
+}
+.wa-profile-img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #444;
+    margin-bottom: 8px;
+}
+
+/* Chat List */
+.wa-chatlist {
+    width: 350px;
+    background: #111b21;
+    border-right: 1px solid #222;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.wa-chatlist-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px 10px 20px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #e9edef;
+}
+
+.wa-chatlist-header i {
+    font-size: 20px;
+    color: #aebac1;
+    cursor: pointer;
+}
+
+.wa-search {
+    display: flex;
+    align-items: center;
+    padding: 0 20px 10px 20px;
+}
+
+.wa-search input {
+    width: 100%;
+    padding: 8px 32px 8px 12px;
+    border-radius: 8px;
+    border: none;
+    background: #202c33;
+    color: #e9edef;
+    font-size: 15px;
+}
+
+.wa-search i {
+    position: relative;
+    left: -28px;
+    color: #aebac1;
+    font-size: 16px;
+}
+
+.wa-chatlist-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 0 20px 10px 20px;
+}
+
+.wa-chatlist-tabs button {
+    background: #202c33;
+    color: #aebac1;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.wa-chatlist-tabs .active {
+    background: #005c4b;
+    color: #e9edef;
+}
+
+.wa-chats {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    overflow-y: auto;
+    flex: 1;
+    scrollbar-width: thin;
+    scrollbar-color: #222d34 #111b21;
+}
+
+.wa-chats::-webkit-scrollbar {
+    width: 8px;
+    background: #111b21;
+}
+
+.wa-chats::-webkit-scrollbar-thumb {
+    background: #222d34;
+    border-radius: 8px;
+}
+
+.wa-chats::-webkit-scrollbar-track {
+    background: #111b21;
+}
+
+.wa-chats {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.wa-chat {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px 8px 16px; /* slightly less padding */
+    cursor: pointer;
+    transition: background 0.2s;
+    gap: 0;
+    min-height: 62px;
+}
+
+.wa-chat:hover {
+    background: #222d34;
+}
+
+.wa-chat-img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #444;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.wa-chat-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+.wa-chat-name {
+    font-weight: 500;
+    color: #e9edef;
+    font-size: 15px;
+    margin-bottom: 2px;
+    line-height: 1.1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.wa-chat-msg {
+    color: #aebac1;
+    font-size: 13px;
+    margin-top: 0;
+    line-height: 1.1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.wa-chat-time {
+    color: #aebac1;
+    font-size: 12px;
+    margin-left: 8px;
+    align-self: flex-start;
+    white-space: nowrap;
+    min-width: 48px;
+    text-align: right;
+}
+
+/* --- Responsive fix for chat info overflow --- */
+.wa-chat-info, .wa-chat-name, .wa-chat-msg {
+    min-width: 0;
+}
+
+/* --- Optional: Make time column fixed width for alignment --- */
+.wa-chat-time {
+    width: 52px;
+    text-align: right;
+}
+
+/* Main Panel */
+.wa-mainpanel {
+    flex: 1;
+    background: #222d34;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.wa-mainpanel-content {
+    text-align: center;
+    margin-top: -80px;
+}
+
+.wa-mainpanel-icon {
+    font-size: 90px;
+    color: #25d366;
+    margin-bottom: 30px;
+}
+
+.wa-mainpanel h2 {
+    color: #e9edef;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.wa-mainpanel p {
+    color: #aebac1;
+    font-size: 1rem;
+    margin-bottom: 24px;
+}
+
+.wa-download-btn {
+    background: #25d366;
+    color: #111b21;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 36px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.wa-download-btn:hover {
+    background: #20ba5a;
+}
+
+/* Footer */
+.wa-footer {
+    position: absolute;
+    bottom: 18px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #aebac1;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.wa-footer i {
+    font-size: 14px;
+    color: #aebac1;
+}
